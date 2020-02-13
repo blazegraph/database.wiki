@@ -1,0 +1,1 @@
+<a href="https://github.com/blazegraph/database/releases/latest"><img src="https://www.blazegraph.com/images/blazegraph_logo.png" width="65" align=left> <img src="https://img.shields.io/github/downloads/blazegraph/database/total.svg" width="75" align="right"></a>

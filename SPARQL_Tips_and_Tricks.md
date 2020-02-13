@@ -1,0 +1,1 @@
+SPARQL is magical; sometimes. Here's some tips and tricks.

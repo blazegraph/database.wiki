@@ -1,0 +1,1 @@
+1.  REDIRECT [Blazegraph FAQ](Blazegraph_FAQ "wikilink")

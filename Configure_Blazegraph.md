@@ -1,0 +1,1 @@
+1.  REDIRECT [Configuring Blazegraph](Configuring_Blazegraph "wikilink")

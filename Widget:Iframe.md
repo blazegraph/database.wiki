@@ -1,0 +1,27 @@
+<noinclude>__NOTOC__ This widget allows you to embed any web page on
+your wiki page using an iframe tag.
+
+Created by [Sergey
+Chernyshev](http://www.mediawikiwidgets.org/User:Sergey_Chernyshev)
+
+## Using this widget
+
+For information on how to use this widget, see [widget description page
+on MediaWikiWidgets.org](http://www.mediawikiwidgets.org/Iframe).
+
+<big>**<font color="red">This widget shouldn't be used on a
+publicly-editable wiki.</font>**</big>
+
+While the url is validated to be a valid url, there is no way the widget
+can check the contents of the page that is included. When enabling this
+widget, you allow any user that can edit to include any page, including
+malicious pages (containing trojans, backdoors, viruses etc), pages that
+brake out of the iframe and pages that look like your site, but actually
+is a copy used for phishing.
+
+## Copy to your site
+
+To use this widget on your site, just install [MediaWiki Widgets
+extension](http://www.mediawiki.org/wiki/Extension:Widgets) and copy \[
+full source code\] of this page to your wiki as **** article.
+</noinclude><includeonly><iframe src="<!--{$url|validate:url}-->" frameborder="<!--{$border|validate:int|default:0}-->" width="<!--{$width|escape:html|default:400}-->" height="<!--{$height|escape:html|default:300}-->"></iframe></includeonly>
